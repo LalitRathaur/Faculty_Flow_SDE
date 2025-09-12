@@ -9,20 +9,6 @@ It helps institutions manage **faculty profiles, course workloads, timetables, l
 - [Overview](#overview)
 - [Features](#features)
 - [Tech Stack](#tech-stack)
-- [System Architecture](#system-architecture)
-- [Setup Guide](#setup-guide)
-  - [Prerequisites](#prerequisites)
-  - [Backend Setup](#backend-setup)
-  - [Frontend Setup](#frontend-setup)
-  - [Docker Setup (Optional)](#docker-setup-optional)
-- [Environment Variables](#environment-variables)
-- [Database Schema](#database-schema)
-- [API Endpoints](#api-endpoints)
-- [Testing](#testing)
-- [Deployment](#deployment)
-- [Contributing](#contributing)
-- [Roadmap](#roadmap)
-- [License](#license)
 
 ---
 
@@ -44,13 +30,8 @@ Admins can assign workloads, faculty can track teaching hours, and reports can b
 ---
 
 ## Tech Stack
-- **Backend**: Django REST Framework (or Express.js)
-- **Frontend**: React (Vite)
-- **Database**: PostgreSQL
-- **Auth**: JWT / Django sessions
-- **Deployment**: Docker, Nginx, Gunicorn
-- **Testing**: Pytest, Jest
+- **Backend**: Next.Js
+- **Frontend**: Next.Js
+- **Database**: MonogDb
+- **Auth**: JWT 
 
----
-
-## System Architecture
